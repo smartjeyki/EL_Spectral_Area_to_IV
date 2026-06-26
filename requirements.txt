@@ -1,0 +1,37 @@
+# Python dependencies for:
+# Physics-Informed Machine Learning for Perovskite Solar Cell Characterization
+# Jeykishan Kumar K — IISc / CPRI Bengaluru
+#
+# Install with: pip install -r requirements.txt
+
+# Core scientific computing
+numpy>=1.21.0
+scipy>=1.7.0
+pandas>=1.3.0
+
+# Machine learning
+scikit-learn>=1.0.0
+
+# EL spectrum processing
+matplotlib>=3.4.0
+
+# Web application
+streamlit>=1.20.0
+
+# Excel file handling
+openpyxl>=3.0.0
+xlrd>=2.0.0
+
+# Symbolic regression (optional — requires Julia installation)
+# See: https://astroautomata.com/PySR/installation/
+# pysr>=0.12.0
+
+# Notebook support (optional, for quickstart_demo.ipynb)
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Plotting utilities
+seaborn>=0.11.0
+
+# Progress bars
+tqdm>=4.60.0
